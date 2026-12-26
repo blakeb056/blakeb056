@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>blakeb056: 15,437 contributions in the last year</title>
+<defs>
+  <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00fcfd"/><stop offset="1" stop-color="#d450ff"/></linearGradient>
+  <linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#00fcfd" stop-opacity=".32"/><stop offset="1" stop-color="#d450ff" stop-opacity="0"/></linearGradient>
+  <clipPath id="draw"><rect class="wipe" x="0" y="0" width="900" height="250"/></clipPath>
+</defs>
+<style>
+.wipe{transform-origin:0 0;animation:wipe 2.2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes wipe{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.pulse{transform-box:fill-box;transform-origin:50% 50%;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:.35}50%{transform:scale(2.2);opacity:0}}
+@media (prefers-reduced-motion:reduce){.wipe,.pulse{animation:none}}
+</style>
+<text x="24" y="58" font-size="52" font-weight="800" fill="url(#g)" letter-spacing="-1">15,437</text>
+<text x="24" y="84" font-size="15" fill="#f0f6fc" font-weight="600">contributions in the last year</text>
+<text x="256" y="84" font-size="13" fill="#9198a1">· 99% of it in private repos</text>
+<line x1="24" x2="544" y1="140" y2="140" stroke="#30363d" stroke-dasharray="2 4"/><line x1="24" x2="544" y1="168" y2="168" stroke="#30363d" stroke-dasharray="2 4"/><line x1="24" x2="544" y1="196" y2="196" stroke="#30363d" stroke-dasharray="2 4"/>
+<line x1="24" x2="544" y1="224" y2="224" stroke="#30363d"/>
+<g clip-path="url(#draw)">
+  <path d="M24.0 224.0 L34.0 224.0 L44.0 224.0 L54.0 224.0 L64.0 224.0 L74.0 224.0 L84.0 224.0 L94.0 224.0 L104.0 224.0 L114.0 224.0 L124.0 224.0 L134.0 224.0 L144.0 224.0 L154.0 222.9 L164.0 224.0 L174.0 224.0 L184.0 224.0 L194.0 224.0 L204.0 224.0 L214.0 224.0 L224.0 224.0 L234.0 224.0 L244.0 224.0 L254.0 220.1 L264.0 218.0 L274.0 215.7 L284.0 223.3 L294.0 224.0 L304.0 223.9 L314.0 222.4 L324.0 224.0 L334.0 223.8 L344.0 224.0 L354.0 223.8 L364.0 205.4 L374.0 211.0 L384.0 211.2 L394.0 203.7 L404.0 220.1 L414.0 201.7 L424.0 182.4 L434.0 178.3 L444.0 175.6 L454.0 194.8 L464.0 195.5 L474.0 189.7 L484.0 181.0 L494.0 179.8 L504.0 187.3 L514.0 168.3 L524.0 163.0 L534.0 144.7 L544.0 112.0 L544 224 L24 224 Z" fill="url(#fill)"/>
+  <path d="M24.0 224.0 L34.0 224.0 L44.0 224.0 L54.0 224.0 L64.0 224.0 L74.0 224.0 L84.0 224.0 L94.0 224.0 L104.0 224.0 L114.0 224.0 L124.0 224.0 L134.0 224.0 L144.0 224.0 L154.0 222.9 L164.0 224.0 L174.0 224.0 L184.0 224.0 L194.0 224.0 L204.0 224.0 L214.0 224.0 L224.0 224.0 L234.0 224.0 L244.0 224.0 L254.0 220.1 L264.0 218.0 L274.0 215.7 L284.0 223.3 L294.0 224.0 L304.0 223.9 L314.0 222.4 L324.0 224.0 L334.0 223.8 L344.0 224.0 L354.0 223.8 L364.0 205.4 L374.0 211.0 L384.0 211.2 L394.0 203.7 L404.0 220.1 L414.0 201.7 L424.0 182.4 L434.0 178.3 L444.0 175.6 L454.0 194.8 L464.0 195.5 L474.0 189.7 L484.0 181.0 L494.0 179.8 L504.0 187.3 L514.0 168.3 L524.0 163.0 L534.0 144.7 L544.0 112.0" fill="none" stroke="url(#g)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle class="pulse" cx="544.0" cy="112.0" r="5" fill="#d450ff"/>
+  <circle cx="544.0" cy="112.0" r="4.5" fill="#d450ff" stroke="#0d1117" stroke-width="2"/>
+  <text x="474.0" y="100.0" font-size="11.5" fill="#f0f6fc" font-weight="600" text-anchor="middle">2,239 in one week</text>
+</g>
+<text x="44.0" y="242" font-size="11" fill="#9198a1" text-anchor="middle">Jan</text><text x="84.0" y="242" font-size="11" fill="#9198a1" text-anchor="middle">Feb</text><text x="124.0" y="242" font-size="11" fill="#9198a1" text-anchor="middle">Mar</text><text x="174.0" y="242" font-size="11" fill="#9198a1" text-anchor="middle">Apr</text><text x="214.0" y="242" font-size="11" fill="#9198a1" text-anchor="middle">May</text><text x="264.0" y="242" font-size="11" fill="#9198a1" text-anchor="middle">Jun</text><text x="304.0" y="242" font-size="11" fill="#9198a1" text-anchor="middle">Jul</text><text x="344.0" y="242" font-size="11" fill="#9198a1" text-anchor="middle">Aug</text><text x="394.0" y="242" font-size="11" fill="#9198a1" text-anchor="middle">Sep</text><text x="434.0" y="242" font-size="11" fill="#9198a1" text-anchor="middle">Oct</text><text x="474.0" y="242" font-size="11" fill="#9198a1" text-anchor="middle">Nov</text><text x="524.0" y="242" font-size="11" fill="#9198a1" text-anchor="middle">Dec</text>
+<line x1="568" x2="568" y1="34" y2="218" stroke="#30363d"/>
+<text x="596" y="76" font-size="40" font-weight="800" fill="url(#g)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">121</text>
+<text x="596" y="98" font-size="12.5" fill="#9198a1">day streak, going now</text><text x="748" y="76" font-size="40" font-weight="800" fill="url(#g)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">121</text>
+<text x="748" y="98" font-size="12.5" fill="#9198a1">longest streak, days</text><text x="596" y="172" font-size="40" font-weight="800" fill="url(#g)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">633</text>
+<text x="596" y="194" font-size="12.5" fill="#9198a1">best day · Dec 25</text><text x="748" y="172" font-size="40" font-weight="800" fill="url(#g)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">8</text>
+<text x="748" y="194" font-size="12.5" fill="#9198a1">pull requests</text>
+</svg>
